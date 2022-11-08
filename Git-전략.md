@@ -47,17 +47,17 @@ master → [feature | fix]/${issueNumber}-${기능이름} → pr → master
 ex) feature/50-login, fix/51-signup
 ```
 
-## Branch 네이밍 컨벤션
+<br/>
 
----
+## Branch 네이밍 컨벤션
 
 - `(feature | bugfix)/<Issue#>-<Name>`
 - 이슈나눌 때 백엔드, 프론트 나눠서 이슈를 작성해야 한다.
 - 이슈와 관련지어 영어로 네이밍한다.
 
-## Commit Convention
+<br/>
 
----
+## Commit Convention
 
 ```tsx
 <Emoji> <Type>: <Message>
@@ -81,9 +81,9 @@ ex) feature/50-login, fix/51-signup
 - Commit Message
     - 적당히 한글/영어 섞어쓰자 (되도록 한글로)
 
-## PR
+<br/>
 
----
+## PR
 
 ### PR을 master로 머지시 squash 머지 사용
 
@@ -96,6 +96,8 @@ ex) feature/50-login, fix/51-signup
 
 ```markdown
 # 템플릿
+
+<br/>
 
 ## 체크 리스트
 
@@ -132,9 +134,9 @@ ex) feature/50-login, fix/51-signup
 
 [2분 59초 안에 좋은 PR 작성하기](https://bluayer.com/29)
 
-## Issue
+<br/>
 
----
+## Issue
 
 - 매주 월요일 스프린트 회의 후에 이슈 발행
 - 데일리 스크럼에서 안건으로 상정되면 이슈 추가 발행
@@ -202,9 +204,9 @@ assignees: ''
 - 기타 참고할만한 링크나 도움이 될만한 정보를 추가해주세요.
 ```
 
-## Label
+<br/>
 
----
+## Label
 
 - 🌿 백엔드
 - 💎 프론트엔드
