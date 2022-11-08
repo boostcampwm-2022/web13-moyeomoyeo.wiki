@@ -2,7 +2,7 @@
 
 ## Ground Rules
 
-- [❤️‍🔥 업무 규칙]()
+- [❤️‍🔥 업무 규칙](https://github.com/boostcampwm-2022/Web13/wiki/%EC%97%85%EB%AC%B4-%EA%B7%9C%EC%B9%99)
 - [📬 협업 Rule]()
 - [🔖 Git 전략]()
 - [📕 변수, 파일, 네이밍, 폴더 구성]()
