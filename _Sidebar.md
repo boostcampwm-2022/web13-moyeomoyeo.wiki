@@ -7,4 +7,12 @@
 - [🔖 Git 전략](https://github.com/boostcampwm-2022/Web13/wiki/Git-%EC%A0%84%EB%9E%B5)
 - [📕 변수, 파일, 네이밍, 폴더 구성](https://github.com/boostcampwm-2022/Web13/wiki/%EB%B3%80%EC%88%98,-%ED%8C%8C%EC%9D%BC,-%EB%84%A4%EC%9D%B4%EB%B0%8D,-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%84%B1)
 
-## 제목2
+## 스크럼 기록
+
+- [1주차 스크럼 기록들]()
+- [2주차 스크럼 기록들]()
+- [3주차 스크럼 기록들]()
+- [4주차 스크럼 기록들]()
+- [5주차 스크럼 기록들]()
+- [6주차 스크럼 기록들]()
+
