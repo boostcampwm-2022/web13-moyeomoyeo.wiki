@@ -37,6 +37,10 @@ git flow([참고링크](https://techblog.woowahan.com/2553/)), **github flow([�
     - 이슈 넘버를 브랜치명 앞에 붙임으로써 구분할 수 있다.
 - branch 구조
 
+  - `main` - 배포용. 최상단 브랜치
+  - `develop` - 개발 통합용
+  - `feature/*` - 개발 피쳐별 브랜치
+  - `bugfix/*` - 버그 수정 피쳐별 브랜치
  
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a67b9ffb-7790-41ac-8fb0-9f30d17f319a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221108%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221108T020851Z&X-Amz-Expires=86400&X-Amz-Signature=355529f764583fed267772468ff41458f4c7e860943a333f4f5e3269397a944c&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22Untitled.png%22&x-id=GetObject)
 
