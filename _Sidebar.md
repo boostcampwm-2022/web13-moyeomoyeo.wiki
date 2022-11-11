@@ -48,7 +48,7 @@
     <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%5B1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%EA%B9%80%EB%AA%85%EC%9D%BC">김명일</a></li>
     <li><a href="">박민경</a></li>
     <li><a href="">박종혁</a></li>
-    <li><a href="">양승찬</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%5B1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%EC%96%91%EC%8A%B9%EC%B0%AC">양승찬</a></li>
   <ul/>
   </div>
   </details>
