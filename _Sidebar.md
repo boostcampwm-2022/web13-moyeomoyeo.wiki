@@ -27,8 +27,30 @@
 <div markdown="1">
 <ul>
  <li><a href="">2022-11-11</a></li>
- <li><a href="">2022-11-14</a></li>
- <li><a href="">2022-11-15</a></li>
+ <li><a href="">2022-11-18</a></li>
+ <li><a href="">2022-11-25</a></li>
+ <li><a href="">2022-12-2</a></li>
+ <li><a href="">2022-12-9</a></li>
+ <li><a href="">2022-12-16</a></li>
+<ul/>
+</div>
+</details>
+
+<details>
+<summary>개인회고</summary>
+<div markdown="1">
+<ul>
+  <li>
+<summary>개인회고</summary>
+<div markdown="1">
+<ul>
+ <li><a href="">김명일</a></li>
+ <li><a href="">박민경</a></li>
+ <li><a href="">박종혁</a></li>
+ <li><a href="">양승찬</a></li>
+<ul/>
+</div>
+</li>
 <ul/>
 </div>
 </details>
