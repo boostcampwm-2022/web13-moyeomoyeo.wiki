@@ -42,16 +42,81 @@
 <ul>
 <li>
   <details>
-<summary>개인회고</summary>
-<div markdown="1">
-<ul>
- <li><a href="">김명일</a></li>
- <li><a href="">박민경</a></li>
- <li><a href="">박종혁</a></li>
- <li><a href="">양승찬</a></li>
-<ul/>
-</div>
-</details>
+  <summary>2022-11-11</summary>
+  <div markdown="1">
+  <ul>
+    <li><a href="">김명일</a></li>
+    <li><a href="">박민경</a></li>
+    <li><a href="">박종혁</a></li>
+    <li><a href="">양승찬</a></li>
+  <ul/>
+  </div>
+  </details>
+</li>
+<li>
+  <details>
+  <summary>2022-11-18</summary>
+  <div markdown="1">
+  <ul>
+    <li><a href="">김명일</a></li>
+    <li><a href="">박민경</a></li>
+    <li><a href="">박종혁</a></li>
+    <li><a href="">양승찬</a></li>
+  <ul/>
+  </div>
+  </details>
+</li>
+<li>
+  <details>
+  <summary>2022-11-25</summary>
+  <div markdown="1">
+  <ul>
+    <li><a href="">김명일</a></li>
+    <li><a href="">박민경</a></li>
+    <li><a href="">박종혁</a></li>
+    <li><a href="">양승찬</a></li>
+  <ul/>
+  </div>
+  </details>
+</li>
+<li>
+  <details>
+  <summary>2022-12-3</summary>
+  <div markdown="1">
+  <ul>
+    <li><a href="">김명일</a></li>
+    <li><a href="">박민경</a></li>
+    <li><a href="">박종혁</a></li>
+    <li><a href="">양승찬</a></li>
+  <ul/>
+  </div>
+  </details>
+</li>
+<li>
+  <details>
+  <summary>2022-12-9</summary>
+  <div markdown="1">
+  <ul>
+    <li><a href="">김명일</a></li>
+    <li><a href="">박민경</a></li>
+    <li><a href="">박종혁</a></li>
+    <li><a href="">양승찬</a></li>
+  <ul/>
+  </div>
+  </details>
+</li>
+<li>
+  <details>
+  <summary>2022-12-16</summary>
+  <div markdown="1">
+  <ul>
+    <li><a href="">김명일</a></li>
+    <li><a href="">박민경</a></li>
+    <li><a href="">박종혁</a></li>
+    <li><a href="">양승찬</a></li>
+  <ul/>
+  </div>
+  </details>
 </li>
 <ul/>
 </div>
