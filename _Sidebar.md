@@ -40,7 +40,8 @@
 <summary>개인회고</summary>
 <div markdown="1">
 <ul>
-  <li>
+<li>
+  <details>
 <summary>개인회고</summary>
 <div markdown="1">
 <ul>
@@ -50,6 +51,7 @@
  <li><a href="">양승찬</a></li>
 <ul/>
 </div>
+</details>
 </li>
 <ul/>
 </div>
