@@ -26,12 +26,12 @@
 <summary>팀회고</summary>
 <div markdown="1">
 <ul>
- <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-11-%ED%8C%80%ED%9A%8C%EA%B3%A0">2022-11-11</a></li>
- <li><a href="">2022-11-18</a></li>
- <li><a href="">2022-11-25</a></li>
- <li><a href="">2022-12-2</a></li>
- <li><a href="">2022-12-9</a></li>
- <li><a href="">2022-12-16</a></li>
+ <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-11-%ED%8C%80%ED%9A%8C%EA%B3%A0">1주차</a></li>
+ <li><a href="">2주차</a></li>
+ <li><a href="">3주차</a></li>
+ <li><a href="">4주차</a></li>
+ <li><a href="">5주차</a></li>
+ <li><a href="">6주차</a></li>
 <ul/>
 </div>
 </details>
@@ -42,7 +42,7 @@
 <ul>
 <li>
   <details>
-  <summary>2022-11-11</summary>
+  <summary>1주차</summary>
   <div markdown="1">
   <ul>
     <li><a href="">김명일</a></li>
@@ -55,7 +55,7 @@
 </li>
 <li>
   <details>
-  <summary>2022-11-18</summary>
+  <summary>2주차</summary>
   <div markdown="1">
   <ul>
     <li><a href="">김명일</a></li>
@@ -68,7 +68,7 @@
 </li>
 <li>
   <details>
-  <summary>2022-11-25</summary>
+  <summary>3주차</summary>
   <div markdown="1">
   <ul>
     <li><a href="">김명일</a></li>
@@ -81,7 +81,7 @@
 </li>
 <li>
   <details>
-  <summary>2022-12-3</summary>
+  <summary>4주차</summary>
   <div markdown="1">
   <ul>
     <li><a href="">김명일</a></li>
@@ -94,7 +94,7 @@
 </li>
 <li>
   <details>
-  <summary>2022-12-9</summary>
+  <summary>5주차</summary>
   <div markdown="1">
   <ul>
     <li><a href="">김명일</a></li>
@@ -107,7 +107,7 @@
 </li>
 <li>
   <details>
-  <summary>2022-12-16</summary>
+  <summary>6주차</summary>
   <div markdown="1">
   <ul>
     <li><a href="">김명일</a></li>
