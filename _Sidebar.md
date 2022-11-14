@@ -21,6 +21,19 @@
 </div>
 </details>
 
+## 스프린트 회의
+<details>
+<summary>매주의 스프린트 회의!</summary>
+<div markdown="1">
+<ul>
+ <li><a href="">2주차</a></li>
+ <li><a href="">3주차</a></li>
+ <li><a href="">4주차</a></li>
+ <li><a href="">5주차</a></li>
+ <li><a href="">6주차</a></li>
+</div>
+</details>
+
 ## 회고록
 <details>
 <summary>팀회고</summary>
