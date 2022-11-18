@@ -142,3 +142,30 @@
 </div>
 </details>
 
+## 피어세션
+
+<details>
+<summary>피어세션 준비</summary>
+<div markdown="1">
+<ul>
+ <li><a href="">2주차</a></li>
+ <li><a href="">3주차</a></li>
+ <li><a href="">4주차</a></li>
+ <li><a href="">5주차</a></li>
+ <li><a href="">6주차</a></li>
+<ul/>
+</div>
+</details>
+
+<details>
+<summary>피어세션 활동 내용</summary>
+<div markdown="1">
+<ul>
+ <li><a href="">2주차</a></li>
+ <li><a href="">3주차</a></li>
+ <li><a href="">4주차</a></li>
+ <li><a href="">5주차</a></li>
+ <li><a href="">6주차</a></li>
+<ul/>
+</div>
+</details>
