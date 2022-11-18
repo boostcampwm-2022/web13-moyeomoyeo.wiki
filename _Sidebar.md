@@ -79,7 +79,7 @@
   <div markdown="1">
   <ul>
     <li><a href="">김명일</a></li>
-    <li><a href="">박민경</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-%EB%B0%95%EB%AF%BC%EA%B2%BD">박민경</a></li>
     <li><a href="https://myvelop.tistory.com/187">박종혁</a></li>
     <li><a href="">양승찬</a></li>
   <ul/>
