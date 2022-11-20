@@ -11,7 +11,7 @@
 |:--------:|:--------:|:--------:|:--------:|
 | ![img](https://avatars.githubusercontent.com/u/67570061?v=4) | ![img](https://avatars.githubusercontent.com/u/37508296?v=4) | ![img](https://avatars.githubusercontent.com/u/90585081?v=4) | ![img](https://avatars.githubusercontent.com/u/38908080?v=4) |
 | [username1103](https://github.com/username1103) | [kong430](https://github.com/kong430) | [pythonstrup](https://github.com/pythonstrup) | [yangseungchan](https://github.com/yangseungchan) |
-| 내 이름은 김명일 탐정이죠! | 자전거를 사랑하는 박민경씨 | 신도림 김밥 VIP | chosimhe 디발자 |
+| 내 이름은 김명일 탐정이죠! | 약속 브레이커. 집순이 | 신도림 김밥 VIP | chosimhe 디발자 |
 | 거북이 | 토끼 | 비버 | 알파카 |
 
 <br/>
