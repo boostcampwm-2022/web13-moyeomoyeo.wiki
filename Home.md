@@ -1,1 +1,60 @@
-Welcome to the Web13 wiki!
+# 소개
+
+- “모여모여”는 개발자들의 모임 활성화를 위한 서비스입니다.
+- 스터디, 프로젝트, 번개 모임 등 다양한 개발자 동료들과 함께해보세요!
+
+<br/>
+
+# 👨‍👨‍👧‍👦팀원 소개(부캠 동물원)
+
+| J031 김명일 | J074 박민경 | J087 박종혁 | J113 양승찬 |
+|:--------:|:--------:|:--------:|:--------:|
+| ![img](https://avatars.githubusercontent.com/u/67570061?v=4) | ![img](https://avatars.githubusercontent.com/u/37508296?v=4) | ![img](https://avatars.githubusercontent.com/u/90585081?v=4) | ![img](https://avatars.githubusercontent.com/u/38908080?v=4) |
+| [username1103](https://github.com/username1103) | [kong430](https://github.com/kong430) | [pythonstrup](https://github.com/pythonstrup) | [yangseungchan](https://github.com/yangseungchan) |
+| 내 이름은 김명일 탐정이죠! | 자전거를 사랑하는 박민경씨 | 신도림 김밥 VIP | chosimhe 디발자 |
+| 거북이 | 토끼 | 비버 | 알파카 |
+
+<br/>
+
+# 기획의도
+
+- ~~저희는 사람 좋아하는 리트리버(**박종혁**)와 개발자(박민경,양승찬,김명일)들입니다.~~
+- 다양한 개발자들과 소통하고 싶습니다.
+- 특히 부스트 캠퍼분들의 지속적인 소통 창구가 되었으면 합니다.
+
+<br/>
+
+# 팀 목표
+
+### 공통 목표
+
+- 실제로 사용할 수 있는 서비스를 만들자!
+- 즐겁게 개발하자! 그리고 추억도 많이 만들자!
+- 코드 리뷰와 팀 내의 기술 공유를 통해 팀원 모두가 프로젝트의 기술적인 부분을 마스터하자
+
+### 개인 목표
+
+- **터틀**: 안해본거 많이 해보기
+- **레빗**: 즐겁게 열심히 해보자고!!!
+- **비버**: 추억 많이 만들자~~ 너네의 장점을 모두 흡수해버리겠다!!
+- **알파카**: 후회없이 하고 마무리하자
+
+<br/>
+
+# 핵심 기능
+
+- 모임 개설(맥주 마시고 싶을 때 사람 모집 가능)
+- 모임 참가(맥주 마시고 싶을 때 번개 가능)
+- 모임 기록(마셨던 맥주 모임 기록 가능)
+
+<br/>
+
+# 기술스택
+
+- 확정되지 않음!
+
+<br/>
+
+# 디자인
+
+[피그마 링크](https://www.figma.com/file/MIjmx4SKgSXUSwbFBc8CqW/%EB%AA%A8%EC%97%AC%EB%AA%A8%EC%97%AC?node-id=2%3A2)
