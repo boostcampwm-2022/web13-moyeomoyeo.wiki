@@ -142,6 +142,12 @@
 </div>
 </details>
 
+## 📚 이슈 해결 자료 정리
+
+[📙 스토리북 로컬폰트 로딩 관련 이슈](https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%5B%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0%5D-%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B6%81-%EB%A1%9C%EC%BB%AC-%ED%8F%B0%ED%8A%B8-%EC%A0%81%EC%9A%A9%EC%9D%B4-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%8A%88)
+
+
+
 ## 피어세션
 
 <details>
