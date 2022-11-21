@@ -52,7 +52,7 @@
 
 # 기술스택
 
-- 확정되지 않음!
+![image](https://user-images.githubusercontent.com/90585081/202945968-456d32e8-dffd-442e-87d5-ec57c2e5df52.png)
 
 <br/>
 
