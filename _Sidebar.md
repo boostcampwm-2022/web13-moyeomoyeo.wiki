@@ -20,7 +20,7 @@
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-15-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-15</a></li>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-16-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-16</a></li>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-17-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-17</a></li>
- <li><a href="">2022-11-19(비공식 스크럼)</a></li>
+ <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-19-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-19(비공식 스크럼)</a></li>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-21-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-21</a></li>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-22-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-22</a></li>
  <li><a href="">2022-11-23</a></li>
