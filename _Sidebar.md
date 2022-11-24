@@ -201,6 +201,21 @@
 </div>
 </details>
 
+## 🤼‍♂️ 멘토링
+
+<details>
+<summary>데모 준비</summary>
+<div markdown="1">
+<ul>
+  <li><a href="https://brawny-zydeco-6b6.notion.site/11-9-with-12-9b4f6f64ad6c48069ea8b19621603872">1주차</a></li>
+ <li><a href="https://brawny-zydeco-6b6.notion.site/11-16-c8eda99965994634a5cf78665a46268f">2주차</a></li>
+ <li><a href="https://brawny-zydeco-6b6.notion.site/11-23-c2e8f17b24ac47fda4a0fe11dcda13c5">3주차</a></li>
+ <li><a href="">4주차</a></li>
+ <li><a href="">5주차</a></li>
+ <li><a href="">6주차</a></li>
+<ul/>
+</div>
+</details>
 
 
 <br/>
