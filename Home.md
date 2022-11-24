@@ -60,6 +60,6 @@
 
 # 디자인
 
-- 디자인 링크: [피그마 링크](https://www.figma.com/file/MIjmx4SKgSXUSwbFBc8CqW/%EB%AA%A8%EC%97%AC%EB%AA%A8%EC%97%AC?node-id=2%3A2)
+[👩‍🎤 디자인 시안](https://www.figma.com/file/MIjmx4SKgSXUSwbFBc8CqW/%EB%AA%A8%EC%97%AC%EB%AA%A8%EC%97%AC?node-id=2%3A2)
 
 ![image](https://user-images.githubusercontent.com/90585081/202946120-ceefd7fa-cad9-441e-b2ef-68cbe167c99f.png)
