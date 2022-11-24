@@ -52,6 +52,7 @@
 
 # 기술스택
 
+[기술스택 정리 페이지](https://brawny-zydeco-6b6.notion.site/3c158214a4b54985a1ece0b9e3315c96)
 ![image](https://user-images.githubusercontent.com/90585081/202945968-456d32e8-dffd-442e-87d5-ec57c2e5df52.png)
 
 <br/>
