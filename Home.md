@@ -11,7 +11,7 @@
 |:--------:|:--------:|:--------:|:--------:|
 | ![img](https://avatars.githubusercontent.com/u/67570061?v=4) | ![img](https://avatars.githubusercontent.com/u/37508296?v=4) | ![img](https://avatars.githubusercontent.com/u/90585081?v=4) | ![img](https://avatars.githubusercontent.com/u/38908080?v=4) |
 | [username1103](https://github.com/username1103) | [kong430](https://github.com/kong430) | [pythonstrup](https://github.com/pythonstrup) | [yangseungchan](https://github.com/yangseungchan) |
-| 내 이름은 김명일 탐정이죠! | 약속 브레이커. 집순이 | 신도림 김밥 VIP | chosimhe 디발자 |
+| 내 이름은 김명일 탐정이죠! | 막내는 슬퍼요 | 신도림 김밥 VIP | chosimhe 디발자 |
 | 거북이 | 토끼 | 비버 | 알파카 |
 | ![image](https://user-images.githubusercontent.com/90585081/202906164-87810106-3b71-417a-ad79-97fdfa74736d.png) | ![image](https://user-images.githubusercontent.com/90585081/202906064-3c1b3f26-b9bb-4de4-9304-341afc12507b.png) | ![image](https://user-images.githubusercontent.com/90585081/202906106-28c2dc14-e2c7-4504-b638-6763548f473f.png) | ![image](https://user-images.githubusercontent.com/90585081/202906134-6017203f-2f29-40a1-8223-5ecd6ae063b3.png) |
 
@@ -20,7 +20,7 @@
 # 기획의도
 
 - ~~저희는 사람 좋아하는 리트리버(**박종혁**)와 개발자(박민경,양승찬,김명일)들입니다.~~
-- 다양한 개발자들과 소통하고 싶습니다.
+- 다양한 개발자들과 소통하고 싶어, 직접 서비스를 만들기로 했습니다.
 - 특히 부스트 캠퍼분들의 지속적인 소통 창구가 되었으면 합니다.
 
 <br/>
