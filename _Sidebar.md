@@ -165,7 +165,7 @@
 <div markdown="1">
 <ul>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-2%EC%A3%BC%EC%B0%A8-%EC%A4%80%EB%B9%84">2주차</a></li>
- <li><a href="">3주차</a></li>
+ <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-3%EC%A3%BC%EC%B0%A8-%EC%A4%80%EB%B9%84">3주차</a></li>
  <li><a href="">4주차</a></li>
  <li><a href="">5주차</a></li>
  <li><a href="">6주차</a></li>
