@@ -24,7 +24,7 @@
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-21-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-21</a></li>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-22-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-22</a></li>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-23-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-23</a></li>
- <li><a href="">2022-11-24</a></li>
+ <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2022-11-24-%EC%8A%A4%ED%81%AC%EB%9F%BC">2022-11-24</a></li>
  <li><a href="">2022-11-28</a></li>
  <li><a href="">2022-11-29</a></li>
  <li><a href="">2022-11-30</a></li>
