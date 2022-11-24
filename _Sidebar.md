@@ -204,7 +204,7 @@
 ## 🤼‍♂️ 멘토링
 
 <details>
-<summary>데모 준비</summary>
+<summary>chosimhe의 멘토링 기록</summary>
 <div markdown="1">
 <ul>
   <li><a href="https://brawny-zydeco-6b6.notion.site/11-9-with-12-9b4f6f64ad6c48069ea8b19621603872">1주차</a></li>
