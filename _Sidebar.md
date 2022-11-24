@@ -189,7 +189,7 @@
 ## 데모
 
 <details>
-<summary>피어세션 활동 내용</summary>
+<summary>데모 준비</summary>
 <div markdown="1">
 <ul>
  <li><a href="">2주차</a></li>
