@@ -185,3 +185,18 @@
 <ul/>
 </div>
 </details>
+
+## 데모
+
+<details>
+<summary>피어세션 활동 내용</summary>
+<div markdown="1">
+<ul>
+ <li><a href="">2주차</a></li>
+ <li><a href="https://brawny-zydeco-6b6.notion.site/11-25-02941019c41243289c55093cba4d7544">3주차</a></li>
+ <li><a href="">4주차</a></li>
+ <li><a href="">5주차</a></li>
+ <li><a href="">6주차</a></li>
+<ul/>
+</div>
+</details>
