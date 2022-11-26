@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/38908080/204069974-76b3b75a-1600-40ee-b361-059995c8fe3c.svg" width="1200px"/>
+</p>
+
 # 소개
 
 - “모여모여”는 개발자들의 모임 활성화를 위한 서비스입니다.
