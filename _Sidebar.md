@@ -102,7 +102,7 @@
   <ul>
     <li><a href="">김명일</a></li>
     <li><a href="">박민경</a></li>
-    <li><a href="">박종혁</a></li>
+    <li><a href="https://myvelop.tistory.com/188">박종혁</a></li>
     <li><a href="">양승찬</a></li>
   <ul/>
   </div>
