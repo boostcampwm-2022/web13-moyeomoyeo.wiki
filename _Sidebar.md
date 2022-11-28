@@ -44,7 +44,7 @@
 <ul>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">2주차</a></li>
  <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">3주차</a></li>
- <li><a href="">4주차</a></li>
+ <li><a href="https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">4주차</a></li>
  <li><a href="">5주차</a></li>
  <li><a href="">6주차</a></li>
 </div>
