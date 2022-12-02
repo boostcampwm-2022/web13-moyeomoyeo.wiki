@@ -170,6 +170,8 @@
 
 [👾 eslint import order 규칙 적용기](https://brawny-zydeco-6b6.notion.site/eslint-import-order-969a8edbc5e74888bbaa828e9874dbce)
 
+[♻️ useMutation을 이용해 업데이트 로직 구성하기](https://brawny-zydeco-6b6.notion.site/useMutation-842123ba07974bd2b018e0d31aacbb33)
+
 
 ## 🏘️ 피어세션
 
