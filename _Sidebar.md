@@ -168,6 +168,8 @@
 
 [👩‍🎤 @emotion/styled로 만든 컴포넌트에 boolean attribute를 제공할 때 발생하는 이슈](https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%5B%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0%5D-styled%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90-boolean-attribute%EB%A5%BC-%EC%A0%9C%EA%B3%B5%ED%95%A0-%EB%95%8C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%9D%B4%EC%8A%88)
 
+[👾 eslint import order 규칙 적용기](https://brawny-zydeco-6b6.notion.site/eslint-import-order-969a8edbc5e74888bbaa828e9874dbce)
+
 
 ## 🏘️ 피어세션
 
