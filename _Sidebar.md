@@ -1,5 +1,10 @@
 [Home](https://github.com/boostcampwm-2022/Web13/wiki)
 
+## 🔭 개발 기록
+
+[백로그](https://brawny-zydeco-6b6.notion.site/efeb883ee0b244249ea25fb1bdc14763?v=8316943be18c4321b6251cc1c9773cdb)
+
+
 ## 👨🏻‍⚖️ Ground Rules
 
 - [❤️‍🔥 업무 규칙](https://github.com/boostcampwm-2022/Web13-moyeomoyeo/wiki/%EC%97%85%EB%AC%B4-%EA%B7%9C%EC%B9%99)
