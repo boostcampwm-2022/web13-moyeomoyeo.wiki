@@ -206,7 +206,7 @@
 <summary>데모 준비</summary>
 <div markdown="1">
 <ul>
- <li><a href="">2주차</a></li>
+ <li><a href="https://brawny-zydeco-6b6.notion.site/11-18-1cfc388689c74886bfe89608b65d26fe">2주차</a></li>
  <li><a href="https://brawny-zydeco-6b6.notion.site/11-25-02941019c41243289c55093cba4d7544">3주차</a></li>
  <li><a href="https://brawny-zydeco-6b6.notion.site/12-2-18e478f0e66f4dd5a5bf03398c2ab0a7">4주차</a></li>
  <li><a href="https://brawny-zydeco-6b6.notion.site/12-9-ad2087a1d62a4c2d88df64c39ee22246">5주차</a></li>
@@ -214,22 +214,5 @@
 <ul/>
 </div>
 </details>
-
-## 🤼‍♂️ 멘토링
-
-<details>
-<summary>chosimhe의 멘토링 기록</summary>
-<div markdown="1">
-<ul>
-  <li><a href="https://brawny-zydeco-6b6.notion.site/11-9-with-12-9b4f6f64ad6c48069ea8b19621603872">1주차</a></li>
- <li><a href="https://brawny-zydeco-6b6.notion.site/11-16-c8eda99965994634a5cf78665a46268f">2주차</a></li>
- <li><a href="https://brawny-zydeco-6b6.notion.site/11-23-c2e8f17b24ac47fda4a0fe11dcda13c5">3주차</a></li>
- <li><a href="">4주차</a></li>
- <li><a href="">5주차</a></li>
- <li><a href="">6주차</a></li>
-<ul/>
-</div>
-</details>
-
 
 <br/>
