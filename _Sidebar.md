@@ -171,6 +171,10 @@
 
 [♻️ useMutation을 이용해 업데이트 로직 구성하기](https://brawny-zydeco-6b6.notion.site/useMutation-842123ba07974bd2b018e0d31aacbb33)
 
+[🐳 CI/CD 파이프라인 구축](https://rural-sunscreen-ad9.notion.site/Github-Actions-CI-CD-486f3b6a148742cc8f42525f88d090c7)
+
+[🌐 SSL 분투기](https://rural-sunscreen-ad9.notion.site/SSL-14578a1506f24084bebabc83af0367f1)
+
 
 ## 📱 데모
 
