@@ -209,7 +209,7 @@
  <li><a href="">2주차</a></li>
  <li><a href="https://brawny-zydeco-6b6.notion.site/11-25-02941019c41243289c55093cba4d7544">3주차</a></li>
  <li><a href="https://brawny-zydeco-6b6.notion.site/12-2-18e478f0e66f4dd5a5bf03398c2ab0a7">4주차</a></li>
- <li><a href="">5주차</a></li>
+ <li><a href="https://brawny-zydeco-6b6.notion.site/12-9-ad2087a1d62a4c2d88df64c39ee22246">5주차</a></li>
  <li><a href="">6주차</a></li>
 <ul/>
 </div>
