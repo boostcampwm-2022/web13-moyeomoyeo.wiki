@@ -62,8 +62,11 @@ git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <stron
 
 ex) feature/50-login, fix/51-login-error
 </code></pre>
-<h2>Branch 네이밍 컨벤션</h2>
-<hr>
+
+<br/>
+
+## Branch 네이밍 컨벤션
+
 <ul>
 <li><code>(feature|fix|refactor)/&lt;Issue#&gt;-&lt;Name&gt;</code></li>
 <li>이슈나눌 때 백엔드, 프론트 나눠서 이슈를 작성해야 한다.</li>
