@@ -208,7 +208,9 @@ assignees: ''
 - 참고 사항을 적어주세요. 해당 작업을 하는 사람이 참고해야 하는 내용을 자유로운 형식으로 적을 수 있습니다.
 </code></pre>
 <p><strong>Bugfix 템플릿</strong></p>
-<pre><code class="language-markdown">---
+<pre><code class="language-markdown">
+
+---
 name: Bug request
 about: 수정 작성해주세요.
 title: 'fix: '
