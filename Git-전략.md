@@ -53,8 +53,9 @@ git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <stron
 <li><code>fix/*</code> - 버그 수정 피쳐별 브랜치</li>
 <li><code>refactor/*</code> - 리팩토링 브랜치</li>
 </ul>
+
 ![image](https://user-images.githubusercontent.com/90585081/207246973-a04a5870-4aa3-4bb0-9c12-b7fc19aba421.png)
-</li>
+
 </ul>
 <pre><code class="language-python">1. develop → [feature | fix | refactor]/${issueNumber}-${기능이름} → pr → develop
 2. main -&gt; develop -&gt; main
