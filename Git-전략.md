@@ -106,8 +106,11 @@ fix | 버그 수정
 </ul>
 </li>
 </ul>
+
+<br/>
+
 <h2>PR</h2>
-<hr>
+
 <h3>PR을 master로 머지시 squash 머지 사용</h3>
 <ul>
 <li>하나의 feature를 작게 가져가 1명이 처리
