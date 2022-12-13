@@ -1,3 +1,7 @@
+- 노션링크: https://brawny-zydeco-6b6.notion.site/Git-d6cccacd7eea4f09aec92cb1fa5bee28
+
+<br/>
+
 <h2>Branch 전략</h2>
 
 git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <strong>github flow(<a href="https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/">참고링크</a>)</strong>, gitlab flow
