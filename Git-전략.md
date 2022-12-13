@@ -1,7 +1,8 @@
 <h2>Branch 전략</h2>
-<hr>
-<p>git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <strong>github flow(<a href="https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/">참고링크</a>)</strong>, gitlab flow</p>
-<h3><strong>github flow + develop</strong></h3>
+
+git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <strong>github flow(<a href="https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/">참고링크</a>)</strong>, gitlab flow
+
+### github flow + develop
 <ul>
 <li>
 <p><strong>정의</strong></p>
@@ -52,7 +53,7 @@
 <li><code>fix/*</code> - 버그 수정 피쳐별 브랜치</li>
 <li><code>refactor/*</code> - 리팩토링 브랜치</li>
 </ul>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0a7b74ba-19b0-4cc7-a0be-3ca94fae82a6/Untitled.png" alt="Untitled"></p>
+![image](https://user-images.githubusercontent.com/90585081/207246973-a04a5870-4aa3-4bb0-9c12-b7fc19aba421.png)
 </li>
 </ul>
 <pre><code class="language-python">1. develop → [feature | fix | refactor]/${issueNumber}-${기능이름} → pr → develop
@@ -136,7 +137,9 @@ fix | 버그 수정
 - 참고했던 링크 등 참고 사항을 적어주세요. 코드 리뷰하는 사람이 참고해야 하는 내용을 자유로운 형식으로 적을 수 있습니다.
 </code></pre>
 <h3>PR 작성 항목</h3>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3e196c61-964f-4ac9-85c0-f4bd13287aeb/Untitled.png" alt="Untitled"></p>
+
+![image](https://user-images.githubusercontent.com/90585081/207247197-9de3c93e-7ae5-40f6-9f39-7ce1d74d625b.png)
+
 <ul>
 <li>
 <p><strong>PR 제목</strong></p>
