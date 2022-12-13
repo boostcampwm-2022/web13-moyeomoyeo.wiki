@@ -185,13 +185,11 @@ fix | 버그 수정
 <p><strong>Feature 템플릿</strong></p>
 <pre><code class="language-markdown">.github/ISSUE_TEMPLATE/feature_request.md
 
----
 name: Feature request
 about: 기능 구현 예정을 작성해주세요.
 title: '[backlog-number] '
 label: '✨ feature'
 assignees: ''
----
 
 ## 요구 사항
 
@@ -210,13 +208,11 @@ assignees: ''
 <p><strong>Bugfix 템플릿</strong></p>
 <pre><code class="language-markdown">
 
----
 name: Bug request
 about: 수정 작성해주세요.
 title: 'fix: '
 label: '🐛 수정'
 assignees: ''
----
 
 ## 버그 상세 설명
 
