@@ -21,8 +21,8 @@ git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <stron
 <li>현재 서비스가 배포되어 있지 않고 별도의 팀(예를 들어 QA팀)에서 테스트를 진행하거나 하지 않는데, git flow를 써야할까?
 &lt;/aside&gt;</li>
 </ul>
-<p>&lt;aside&gt;
-💡 그렇다면 Github Flow를 사용하는 이유는?</p>
+
+<p>💡 그렇다면 Github Flow를 사용하는 이유는?</p>
 <ul>
 <li>브랜치 전략이 단순하기 때문에 효율성이 높을 거라고 판단했다.</li>
 <li>Main 브랜치를 깔끔하게 유지해야하는 전략이기 때문에 PR을 날릴 때마다 코드 리뷰가 강제할 수 있다.</li>
@@ -55,7 +55,7 @@ git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <stron
 </ul>
 </ul>
 
-![image](https://user-images.githubusercontent.com/90585081/207246973-a04a5870-4aa3-4bb0-9c12-b7fc19aba421.png)
+![image](https://user-images.githubusercontent.com/90585081/207247828-e142f6af-18db-4b06-bfb4-cd93aec67f08.png)
 
 <pre><code class="language-python">1. develop → [feature | fix | refactor]/${issueNumber}-${기능이름} → pr → develop
 2. main -&gt; develop -&gt; main
