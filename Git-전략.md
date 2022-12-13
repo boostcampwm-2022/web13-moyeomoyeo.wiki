@@ -14,20 +14,17 @@ git flow(<a href="https://techblog.woowahan.com/2553/">참고링크</a>), <stron
 <li>리뷰를 받고 master 로 푸쉬되면, 즉시 배포한다.</li>
 </ol>
 <p><a href="https://wookkl.tistory.com/57">GIt-flow, GitLab-flow, Github-flow란?</a></p>
-<p>&lt;aside&gt;
-💡 Git flow를 선택하지 않은 이유</p>
+<p>💡 Git flow를 선택하지 않은 이유</p>
 <ul>
 <li>git flow는 개발과 테스트, 릴리즈 등을 동시에 진행하면서 서비스를 관리하기 위한 브랜치 전략이다.</li>
-<li>현재 서비스가 배포되어 있지 않고 별도의 팀(예를 들어 QA팀)에서 테스트를 진행하거나 하지 않는데, git flow를 써야할까?
-&lt;/aside&gt;</li>
+<li>현재 서비스가 배포되어 있지 않고 별도의 팀(예를 들어 QA팀)에서 테스트를 진행하거나 하지 않는데, git flow를 써야할까?</li>
 </ul>
 
 <p>💡 그렇다면 Github Flow를 사용하는 이유는?</p>
 <ul>
 <li>브랜치 전략이 단순하기 때문에 효율성이 높을 거라고 판단했다.</li>
 <li>Main 브랜치를 깔끔하게 유지해야하는 전략이기 때문에 PR을 날릴 때마다 코드 리뷰가 강제할 수 있다.</li>
-<li>해당 프로젝트가 서비스로 정착되고나서 git flow를 적용해도 괜찮을 거라고 생각한다.
-&lt;/aside&gt;</li>
+<li>해당 프로젝트가 서비스로 정착되고나서 git flow를 적용해도 괜찮을 거라고 생각한다.</li>
 </ul>
 </li>
 <li>
