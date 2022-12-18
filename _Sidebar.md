@@ -159,20 +159,21 @@
 </div>
 </details>
 
-## 📚 이슈 해결 자료 정리
+## 📚 주요 개발일지
 
-[📙 스토리북 로컬폰트 로딩 관련 이슈](https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%5B%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0%5D-%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B6%81-%EB%A1%9C%EC%BB%AC-%ED%8F%B0%ED%8A%B8-%EC%A0%81%EC%9A%A9%EC%9D%B4-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%8A%88)
+[🧚 더 쓰기 좋은 서비스를 만들기 위한 UX 개선기](https://boostcamp-wm.notion.site/e959fbc871514fb29a407dfe3f2447b9)
 
-[👩‍🎤 @emotion/styled로 만든 컴포넌트에 boolean attribute를 제공할 때 발생하는 이슈](https://github.com/boostcampwm-2022/web13-moyeomoyeo/wiki/%5B%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0%5D-styled%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90-boolean-attribute%EB%A5%BC-%EC%A0%9C%EA%B3%B5%ED%95%A0-%EB%95%8C-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%9D%B4%EC%8A%88)
+[📄 페이지네이션과 쿼리 최적화](https://boostcamp-wm.notion.site/feat-2a1dd8ea684d44ebb7176d5efbbc8aeb)
 
-[👾 eslint import order 규칙 적용기](https://brawny-zydeco-6b6.notion.site/eslint-import-order-969a8edbc5e74888bbaa828e9874dbce)
+[🚫 프론트엔드 선언적 에러처리](https://boostcamp-wm.notion.site/957e4b7034d64d0c8fa59f47e58c112d)
 
-[♻️ useMutation을 이용해 업데이트 로직 구성하기](https://brawny-zydeco-6b6.notion.site/useMutation-842123ba07974bd2b018e0d31aacbb33)
+[📕 스토리북 이거 왜 쓰나요?](https://brawny-zydeco-6b6.notion.site/useMutation-842123ba07974bd2b018e0d31aacbb33)
 
-[🐳 CI/CD 파이프라인 구축](https://rural-sunscreen-ad9.notion.site/Github-Actions-CI-CD-486f3b6a148742cc8f42525f88d090c7)
+[🚰 CI/CD 파이프라인 구축](https://boostcamp-wm.notion.site/957e4b7034d64d0c8fa59f47e58c112d)
 
-[🌐 SSL 분투기](https://rural-sunscreen-ad9.notion.site/SSL-14578a1506f24084bebabc83af0367f1)
+[🤺 N+1 Problem ](https://boostcamp-wm.notion.site/N-1-Problem-0712852cc7884479b423857e1a7629d6)
 
+[👉 ...더 보기](https://brawny-zydeco-6b6.notion.site/Cho-Sim-He-688c8884e0f74616abfdbcb73ea6fc09)
 
 ## 📱 데모
 
