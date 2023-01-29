@@ -173,6 +173,10 @@
 
 [🤺 N+1 Problem ](https://boostcamp-wm.notion.site/N-1-Problem-0712852cc7884479b423857e1a7629d6)
 
+[🧹 모달 로직 리팩토링](https://velog.io/@seungchan__y/%ED%81%B4%EB%A6%B0%ED%95%9C-%EB%AA%A8%EB%8B%AC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-%EB%AA%A8%EB%8B%AC%EA%B3%BC-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%9D%98-%EB%B6%84%EB%A6%AC)
+
+[🧼 SSE 기반의 알림으로 개편하는 이유](https://brawny-zydeco-6b6.notion.site/Cho-Sim-He-688c8884e0f74616abfdbcb73ea6fc09?p=8c6ab87dbdca4174b38370b500c9da47&pm=s)
+
 [👉 ...더 보기](https://brawny-zydeco-6b6.notion.site/Cho-Sim-He-688c8884e0f74616abfdbcb73ea6fc09)
 
 ## 📱 데모
